@@ -1,28 +1,49 @@
 import React from 'react';
-import { Leaf, Tree, Scissors } from '@phosphor-icons/react';
+import { Leaf, Tree, Scissors, Plant, Drop, FlowerTulip } from '@phosphor-icons/react';
 import styles from './Services.module.css';
 
 const services = [
   {
     id: 1,
+    title: "Paisagismo",
+    description: "Projetos criativos e harmônicos para transformar seu ambiente em um verdadeiro oásis natural.",
+    image: "/podagem-jardim.png",
+    icon: <FlowerTulip size={32} weight="duotone" />
+  },
+  {
+    id: 2,
     title: "Manutenção de Jardim",
     description: "Cuidado contínuo para manter seu jardim sempre saudável, verde e livre de pragas.",
     image: "/manutencao-jardim.png",
     icon: <Leaf size={32} weight="duotone" />
   },
   {
-    id: 2,
-    title: "Podagem de Árvores",
-    description: "Técnicas profissionais para controle de crescimento, segurança e estética da sua árvore.",
-    image: "/podagem-arvore1.png",
-    icon: <Tree size={32} weight="duotone" />
+    id: 3,
+    title: "Jardim Vertical",
+    description: "Soluções inteligentes e elegantes para paredes verdes, otimizando espaço com beleza e frescor.",
+    image: "/jardin-vertical.png",
+    icon: <Plant size={32} weight="duotone" />
   },
   {
-    id: 3,
-    title: "Podagem de Jardim",
-    description: "Aparos precisos de arbustos e folhagens para um acabamento simétrico e elegante.",
-    image: "/podagem-jardim.png",
+    id: 4,
+    title: "Implantação de Jardim",
+    description: "Execução completa de projetos paisagísticos, do plantio à preparação do solo.",
+    image: "/implatacao-jardin.png",
+    icon: <Drop size={32} weight="duotone" />
+  },
+  {
+    id: 5,
+    title: "Limpeza de Coqueiro",
+    description: "Trabalho especializado em altura para limpeza, remoção de palhas secas e estética do seu coqueiro.",
+    image: "/limpeza-coqueiro.png",
     icon: <Scissors size={32} weight="duotone" />
+  },
+  {
+    id: 6,
+    title: "Poda e Supressão de Árvore",
+    description: "Técnicas profissionais e seguras para controle de crescimento, manejo de risco e remoção técnica.",
+    image: "/podagem-arvore1.png",
+    icon: <Tree size={32} weight="duotone" />
   }
 ];
 
